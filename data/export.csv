@@ -1,0 +1,3 @@
+travel_km,mode,meals,food_type,energy_kwh,total_carbon,date
+3.0,bus,4,meat,6.0,23.3,2025-11-11
+4.0,walk,6,vegan,7.0,15.5,2025-11-11

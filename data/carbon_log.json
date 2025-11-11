@@ -1,0 +1,20 @@
+[
+    {
+        "travel_km": 3.0,
+        "mode": "bus",
+        "meals": 4,
+        "food_type": "meat",
+        "energy_kwh": 6.0,
+        "total_carbon": 23.3,
+        "date": "2025-11-11"
+    },
+    {
+        "travel_km": 4.0,
+        "mode": "walk",
+        "meals": 6,
+        "food_type": "vegan",
+        "energy_kwh": 7.0,
+        "total_carbon": 15.5,
+        "date": "2025-11-11"
+    }
+]
