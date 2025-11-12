@@ -1,5 +1,5 @@
 from datetime import datetime, timedelta
-from data_manager import read_logs
+from .data_manager import read_logs
 
 def get_streak():
     logs = read_logs()

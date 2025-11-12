@@ -1,5 +1,5 @@
 from datetime import datetime, timedelta
-from data_manager import read_logs
+from .data_manager import read_logs
 
 def calculate_average(days=7):
     logs = read_logs()

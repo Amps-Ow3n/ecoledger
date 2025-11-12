@@ -16,5 +16,14 @@
         "energy_kwh": 7.0,
         "total_carbon": 15.5,
         "date": "2025-11-11"
+    },
+    {
+        "travel_km": 4.0,
+        "mode": "car",
+        "meals": 5,
+        "food_type": "vegan",
+        "energy_kwh": 5.0,
+        "total_carbon": 13.34,
+        "date": "2025-11-12"
     }
 ]

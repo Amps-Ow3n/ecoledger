@@ -1,5 +1,5 @@
 import csv
-from data_manager import read_logs
+from .data_manager import read_logs
 
 def export_csv(filename="data/export.csv"):
     logs = read_logs()

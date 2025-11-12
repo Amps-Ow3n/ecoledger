@@ -1,4 +1,4 @@
-from config_manager import load_config
+from .config_manager import load_config
 
 def calculate_carbon(travel_km, mode, meals, food_type, energy_kwh):
     config = load_config()

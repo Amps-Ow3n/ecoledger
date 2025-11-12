@@ -1,4 +1,4 @@
-from data_manager import read_logs
+from .data_manager import read_logs
 
 def check_achievements():
     logs = read_logs()

@@ -1,0 +1,2 @@
+[console_scripts]
+ecoledger = ecoledger.main:app

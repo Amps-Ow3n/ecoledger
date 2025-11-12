@@ -1,0 +1,67 @@
+Metadata-Version: 2.4
+Name: ecoledger
+Version: 0.1.0
+Summary: A CLI tool to track and manage personal carbon footprint.
+Home-page: https://github.com/Amps-Ow3n/ecoledger
+Author: Ampaire Owen
+Author-email: ampaireowen234@gmail.com
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Classifier: Environment :: Console
+Classifier: Topic :: Utilities
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: typer>=0.9.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# EcoLedger
+
+CLI personal carbon tracker built in Python.  
+Track your travel, food, and energy carbon footprint, view averages, and get achievements.
+
+---
+
+## Features
+- Track travel, food, and energy carbon footprint
+- View weekly (7-day) or monthly (30-day) averages
+- Check daily streaks and achievements
+- Export logs to CSV
+- Modern CLI commands via Typer
+
+---
+
+## Installation
+```bash
+git clone https://github.com/Amps-Ow3n/ecoledger.git
+cd ecoledger
+python -m venv venv
+venv\Scripts\activate
+pip install -e .
+
+ecoledger add to add new log entry
+ecoledger summary to view summary report
+ecoledger average 7 to view 7 day average 
+ecoledger average 30 to view 30 day average 
+
+ecoledger export to export to csv
+ecoledger streak to check streaks
+ecoledger badges to check achievement badges
+
+## conclusion
+Feel free to fork and submit pull requests. Please follow the contribution guidelines.
+
+## Solve `setuptools` Issue & Add Typer
+
+If `setuptools` shows “could not be resolved,” you likely need to **install it in your venv**:
+
+```bash
+pip install --upgrade setuptools
+
